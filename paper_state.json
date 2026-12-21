@@ -19,8 +19,8 @@
      "real": 0.6,
      "best": 3.3153415,
      "active": false,
-     "nbars": 56,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 57,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-LADDER",
@@ -29,7 +29,7 @@
      "entry_time": "2026-10-30 00:00:00",
      "entry": 698.1207650000001,
      "stop": 746.7518257003152,
-     "cur": 544.0970325597987,
+     "cur": 540.5837279308035,
      "dist": 48.63106070031506,
      "risk_amt": 4.7970190314252745,
      "state": 2,
@@ -39,8 +39,8 @@
      "best": 698.1207650000001,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-LADDER",
@@ -59,8 +59,8 @@
      "best": 1.2369812,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-LADDER",
@@ -79,8 +79,8 @@
      "best": 0.06894551,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-LADDER",
@@ -99,8 +99,8 @@
      "best": 0.15982005,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-LADDER",
@@ -119,8 +119,8 @@
      "best": 0.0057691140000000005,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-LADDER",
@@ -139,8 +139,8 @@
      "best": 95.60217500000002,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-LADDER",
@@ -159,11 +159,11 @@
      "best": 0.2892553,
      "active": false,
      "exit_open": false,
-     "nbars": 50,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 51,
+     "last_time": "2026-12-20 00:00:00"
     }
    ],
-   "last_bar": "2026-12-19 00:00:00"
+   "last_bar": "2026-12-20 00:00:00"
   },
   "D55-TRAIL3": {
    "equity": 980.9160763429833,
@@ -175,7 +175,7 @@
      "entry_time": "2026-10-30 00:00:00",
      "entry": 698.1207650000001,
      "stop": 746.7518257003152,
-     "cur": 473.5616471683069,
+     "cur": 470.8679581085723,
      "dist": 48.63106070031506,
      "risk_amt": 4.7970190314252745,
      "state": 0,
@@ -185,8 +185,8 @@
      "best": 398.65,
      "active": true,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-TRAIL3",
@@ -205,8 +205,8 @@
      "best": 0.03958,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-TRAIL3",
@@ -225,8 +225,8 @@
      "best": 0.0987,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-TRAIL3",
@@ -245,8 +245,8 @@
      "best": 0.003402,
      "active": false,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-TRAIL3",
@@ -255,7 +255,7 @@
      "entry_time": "2026-10-30 00:00:00",
      "entry": 95.60217500000002,
      "stop": 104.56949727363127,
-     "cur": 64.29567104578233,
+     "cur": 64.10526597778404,
      "dist": 8.967322273631254,
      "risk_amt": 4.7970190314252745,
      "state": 0,
@@ -265,8 +265,8 @@
      "best": 52.0,
      "active": true,
      "exit_open": false,
-     "nbars": 51,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 52,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-TRAIL3",
@@ -275,7 +275,7 @@
      "entry_time": "2026-10-31 00:00:00",
      "entry": 0.2892553,
      "stop": 0.34478533777692905,
-     "cur": 0.1483400991279058,
+     "cur": 0.14730866349655675,
      "dist": 0.05553003777692905,
      "risk_amt": 4.772100115296957,
      "state": 0,
@@ -285,8 +285,8 @@
      "best": 0.1135,
      "active": true,
      "exit_open": false,
-     "nbars": 50,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 51,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-TRAIL3",
@@ -305,11 +305,11 @@
      "best": 2.119,
      "active": false,
      "exit_open": false,
-     "nbars": 7,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 8,
+     "last_time": "2026-12-20 00:00:00"
     }
    ],
-   "last_bar": "2026-12-19 00:00:00"
+   "last_bar": "2026-12-20 00:00:00"
   },
   "D55-C1DONCH20": {
    "equity": 994.8053330693344,
@@ -331,8 +331,8 @@
      "best": 0.07114440999999999,
      "active": false,
      "exit_open": false,
-     "nbars": 44,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 45,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-C1DONCH20",
@@ -351,8 +351,8 @@
      "best": 0.01115442,
      "active": false,
      "exit_open": false,
-     "nbars": 44,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 45,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-C1DONCH20",
@@ -371,8 +371,8 @@
      "best": 0.14332830000000002,
      "active": false,
      "exit_open": false,
-     "nbars": 44,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 45,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-C1DONCH20",
@@ -391,8 +391,8 @@
      "best": 0.15292350000000002,
      "active": false,
      "exit_open": false,
-     "nbars": 44,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 45,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-C1DONCH20",
@@ -411,8 +411,8 @@
      "best": 0.1405297,
      "active": false,
      "exit_open": false,
-     "nbars": 44,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 45,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-C1DONCH20",
@@ -431,8 +431,8 @@
      "best": 0.16261865000000003,
      "active": false,
      "exit_open": false,
-     "nbars": 44,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 45,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-C1DONCH20",
@@ -451,8 +451,8 @@
      "best": 1.17851045,
      "active": false,
      "exit_open": false,
-     "nbars": 43,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 44,
+     "last_time": "2026-12-20 00:00:00"
     },
     {
      "book": "D55-C1DONCH20",
@@ -471,11 +471,11 @@
      "best": 2126.39627,
      "active": false,
      "exit_open": false,
-     "nbars": 41,
-     "last_time": "2026-12-19 00:00:00"
+     "nbars": 42,
+     "last_time": "2026-12-20 00:00:00"
     }
    ],
-   "last_bar": "2026-12-19 00:00:00"
+   "last_bar": "2026-12-20 00:00:00"
   }
  }
 }
